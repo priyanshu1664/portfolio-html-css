@@ -1,0 +1,398 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  box-sizing: border-box;
+}
+
+body {
+  background: #080808;
+  color: #fff;
+}
+
+header {
+  height: 20vh;
+  background-position: center;
+
+  display: flex;
+  align-items: center;
+}
+main {
+  width: 100%;
+  height: 100vh;
+  background-image: url("images/background1.png");
+  background-size: cover; /* use cover instead of contain */
+  background-position: center;
+  display: flex;
+  align-items: center; /* vertical centering */
+  justify-content: flex-start; /* left align text */
+  padding-left: 10%; /* push text away from left edge */
+}
+
+.container {
+  width: 90%;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  height: 30px;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  position: relative;
+}
+
+nav a {
+  position: relative; /* needed for ::after positioning */
+  color: #fff;
+  text-decoration: none;
+  font-size: 18px;
+  margin: 0 15px;
+  transition: color 0.3s ease;
+}
+
+nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px; /* just below the text */
+  width: 0; /* start hidden */
+  height: 3px;
+  background: #ff004f;
+  transition: width 0.3s ease;
+}
+
+nav a:hover {
+  color: #00ffaa;
+}
+
+nav a:hover::after {
+  width: 100%; /* animate underline */
+}
+
+.main-text {
+  max-width: 600px;
+}
+
+.main-text p {
+  font-size: 20px;
+  margin-bottom: 15px;
+  font-weight: 500;
+  letter-spacing: 2px;
+}
+
+.main-text h1 {
+  font-size: 45px;
+  line-height: 1.2;
+}
+/* ---------About Section--------- */
+#about {
+  padding: 80px;
+  color: #ababab;
+}
+.row {
+  display: flex;
+
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.about-col-1 {
+  flex-basis: 35%;
+  width: 60vh;
+}
+
+.about-col-1 img {
+  width: 100%;
+  border-radius: 15px;
+}
+
+.about-col-2 {
+  flex-basis: 60%;
+  width: 150vh;
+}
+.about-col-2 p {
+  font-size: 18px;
+}
+.sub-title {
+  font-size: 50px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.tab-titles {
+  display: flex;
+  margin: 20px 0 40px;
+}
+
+.tab-links {
+  margin-right: 50px;
+  font-size: 18px;
+  font-weight: 500;
+  cursor: pointer;
+  position: relative;
+}
+.tab-links::after {
+  content: "";
+  width: 0;
+  height: 3px;
+  background: #ff004f;
+  position: absolute;
+  left: 0;
+  bottom: -8px;
+  transition: 0.5s;
+}
+
+.tab-links.active-link::after {
+  width: 50%;
+}
+
+.tab-contents ul li {
+  list-style: none;
+  margin: 10px 0px;
+}
+
+.tab-contents ul li span {
+  color: #b54769;
+  font-size: 14px;
+}
+
+.tab-contents {
+  display: none;
+}
+.tab-contents.active-tab {
+  display: block;
+}
+
+/* -----------Services---------  */
+#services {
+  padding: 60px 0;
+  color: #ababab;
+
+  margin: 0 auto; /* center horizontally */
+  padding-left: 20px; /* add small padding for mobile */
+}
+
+.services-list {
+  max-width: 60%; /* keep layout readable */
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  grid-gap: 40px;
+  margin-top: 50px;
+}
+
+.services-list div,
+.service-card {
+  background: #262626;
+  padding: 40px;
+  font-weight: 500;
+  border-radius: 10px;
+  transition: transform 0.3s, background 0.3s;
+}
+
+.services-list div h2,
+.service-card h2 {
+  color: #fff;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.services-list div h2 {
+  font-size: 22px;
+}
+.service-card h2 {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.services-list div p,
+.service-card p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #ababab;
+}
+
+.service-card {
+  background: #1a1a1a;
+  padding: 25px;
+  border-radius: 15px;
+}
+
+.service-card i {
+  font-size: 45px;
+  color: #ff004f;
+  margin-bottom: 15px;
+  display: block;
+}
+
+/* Hover effects */
+.services-list div:hover,
+.service-card:hover {
+  background: #ff004f;
+  transform: translateY(-10px);
+  color: #fff;
+}
+
+.service-card:hover {
+  background: #262626;
+}
+
+.services-list div:hover i,
+.service-card:hover i,
+.service-card:hover p {
+  color: #fff;
+}
+
+/* -------- Portfolio -------- */
+#portfolio {
+  padding: 100px 10%;
+}
+
+.work-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.work {
+  position: relative;
+  border-radius: 10px;
+  overflow: hidden;
+  height: 350px;
+  width: 300px;
+}
+
+.work img {
+  width: 100%;
+  height: 250px; /* Fixed height for consistent sizing */
+  object-fit: cover; /* Ensures images fit nicely without distortion */
+  border-radius: 10px;
+  display: block;
+  transition: transform 0.4s, box-shadow 0.4s;
+  height: 350px;
+  width: 300px;
+}
+
+.work img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
+}
+
+.layer {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  background: linear-gradient(rgba(0, 0, 0, 0.5), #ff0045); /* Red overlay */
+  top: 0;
+  left: 0;
+  overflow: hidden;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  text-align: center;
+  opacity: 0;
+  transition: opacity 0.4s ease-in-out;
+}
+
+.layer h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.layer p {
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.layer a {
+  display: inline-block;
+  margin-top: 10px;
+  background: #fff;
+  color: #ff0000;
+  padding: 10px 15px;
+  border-radius: 50%;
+  font-size: 18px;
+  text-decoration: none;
+  transition: transform 0.3s;
+}
+
+.layer a:hover {
+  transform: scale(1.1);
+}
+
+.work:hover .layer {
+  opacity: 1;
+}
+/* -------- Contact -------- */
+#contact {
+  padding: 100px 10%;
+  text-align: center;
+}
+
+.contact-info p {
+  font-size: 16px;
+  margin: 10px 0;
+}
+
+.contact-info i {
+  margin-right: 10px;
+  color: #ff004f;
+}
+
+/* -------- Footer -------- */
+footer {
+  background: #1a1a1a;
+  text-align: center;
+  padding: 20px;
+  margin-top: 30px;
+  color: #ababab;
+  font-size: 14px;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .row {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about-col-1,
+  .about-col-2 {
+    flex-basis: 100%;
+    max-width: 100%;
+  }
+
+  .sub-title::after {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  nav {
+    text-align: center;
+  }
+
+  nav a {
+    margin: 10px;
+  }
+}

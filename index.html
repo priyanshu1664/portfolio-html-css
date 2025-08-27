@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <title>Portfolio Website</title>
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <img src="images/logo.png" alt="logo" class="logo" />
+        <nav>
+          <a href="#">Home</a>
+          <a href="#">About</a>
+          <a href="#">Services</a>
+          <a href="#">Contact</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <div class="main-text">
+        <p>Frontend Developer</p>
+        <h1>
+          Hi, I'm Priyanshu <br />
+          From India
+        </h1>
+      </div>
+      <br />
+    </main>
+    <!-- ---------About Section--------- -->
+    <div id="about">
+      <div class="container">
+        <div class="row">
+          <!-- Left Column: Profile Image -->
+          <div class="about-col-1">
+            <img src="images/profile1.png" alt="Profile Picture" />
+          </div>
+
+          <!-- Right Column: About Info -->
+          <div class="about-col-2">
+            <h1 class="sub-title">About Me</h1>
+            <p>
+              Hi, I’m Priyanshu, a passionate <b>Frontend Developer</b> from
+              India. I love building responsive, interactive, and user-friendly
+              web applications. With a strong foundation in design and
+              development, I bridge the gap between UI/UX and clean functional
+              code.
+            </p>
+
+            <!-- Tabs -->
+            <div class="tab-titles">
+              <p
+                class="tab-links active-link"
+                onclick="opentab('skills', event)"
+              >
+                Skills
+              </p>
+              <p class="tab-links" onclick="opentab('education', event)">
+                Education
+              </p>
+            </div>
+
+            <!-- Skills -->
+            <div class="tab-contents active-tab" id="skills">
+              <ul>
+                <li>
+                  <span>Frontend Development</span><br />
+                  HTML, CSS, JavaScript, React.js
+                </li>
+                <li>
+                  <span>Backend Development</span><br />
+                  Node.js, firebase
+                </li>
+              </ul>
+            </div>
+
+            <!-- Education -->
+            <div class="tab-contents" id="education">
+              <ul>
+                <li>
+                  <span>2019 - 2022</span><br />
+                  B.C.A., [GGSIPU]
+                </li>
+                <li>
+                  <span>2023-2025</span><br />
+                  M.C.A., [IGNOU]
+                </li>
+                <li>
+                  <span>2025</span><br />
+                  Internship on Frontend Web Development, Sharpener
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- -----------Services--------- -->
+    <div id="services">
+      <div class="container">
+        <h1 class="sub-title">My Services</h1>
+
+        <div class="services-list">
+          <div class="service-card">
+            <i class="fa-brands fa-react"></i>
+            <h2>React.js Development</h2>
+            <p>
+              Build modern, fast, and scalable web applications using the power
+              of React.
+            </p>
+          </div>
+          <div class="service-card">
+            <i class="fa-solid fa-lock"></i>
+            <h2>Authentication & Authorization</h2>
+            <p>
+              Implement secure login systems with JWT, Firebase, or OAuth for
+              safe and reliable user access.
+            </p>
+          </div>
+          <div class="service-card">
+            <i class="fa-solid fa-bug"></i>
+            <h2>Bug Fixing & Debugging</h2>
+            <p>
+              Quickly identify and resolve errors in your website or application
+              to ensure smooth performance.
+            </p>
+          </div>
+          <div class="service-card">
+            <i class="fa-solid fa-wrench"></i>
+            <h2>Website Maintenance & Updates</h2>
+            <p>
+              Keep your site fresh, secure, and optimized with regular updates
+              and performance tuning.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ---------Portfolio--------- -->
+    <div id="portfolio">
+      <h1 class="sub-title">My Work</h1>
+      <div class="work-list">
+        <!-- Work 1 -->
+        <div class="work">
+          <img src="images/work1.png" alt="Social Media App" />
+          <div class="layer">
+            <h3>Social Media App</h3>
+            <p>
+              A platform to connect with friends, share posts, and chat in real
+              time.
+            </p>
+            <a href="#"><i class="fas fa-share-alt"></i></a>
+          </div>
+        </div>
+
+        <!-- Work 2 -->
+        <div class="work">
+          <img src="images/work2.png" alt="E-commerce App" />
+          <div class="layer">
+            <h3>E-Commerce App</h3>
+            <p>
+              Online shopping app with secure payments, cart, and order
+              tracking.
+            </p>
+            <a href="#"><i class="fas fa-shopping-cart"></i></a>
+          </div>
+        </div>
+
+        <!-- Work 3 -->
+        <div class="work">
+          <img src="images/work3.png" alt="Music App" />
+          <div class="layer">
+            <h3>Music App</h3>
+            <p>
+              Stream your favorite songs, create playlists, and enjoy offline
+              mode.
+            </p>
+            <a href="#"><i class="fas fa-music"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ---------Contact--------- -->
+    <div id="contact">
+      <div class="container">
+        <h1 class="sub-title">Contact Me</h1>
+        <div class="contact-info">
+          <p>
+            <i class="fa-solid fa-envelope"></i> priyanshusingh1664@gmail.com
+          </p>
+          <p><i class="fa-solid fa-phone"></i> +91 98765 43210</p>
+          <p><i class="fa-brands fa-linkedin"></i> linkedin.com/in/priyanshu</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ---------Footer--------- -->
+    <footer>
+      <p>© 2025 Priyanshu. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+      src = "https://kit.fontawesome.com/4f7f123456.js";
+      crossorigin = "anonymous";
+      var tabLinks = document.getElementsByClassName("tab-links");
+      var tabContents = document.getElementsByClassName("tab-contents");
+
+      function opentab(tabName, event) {
+        // Remove active state from all tabs and contents
+        for (let tabLink of tabLinks) {
+          tabLink.classList.remove("active-link");
+        }
+        for (let tabContent of tabContents) {
+          tabContent.classList.remove("active-tab");
+        }
+
+        // Add active state to clicked tab & related content
+        event.currentTarget.classList.add("active-link");
+        document.getElementById(tabName).classList.add("active-tab");
+      }
+    </script>
+  </body>
+</html>
